@@ -54,7 +54,7 @@ order: 2
 				<header class="major">
 					<h3>STEM Peer Mentor</h3>
           <h4>California State University, Stanislaus</h4>
-          <h5> June 2025 - Present</h5>
+          <h5> June 2025 - October 2026</h5>
 				</header>
 					<ul>
 						<li><b>Academic Support:</b> Provide personalized guidance to students navigating academic challenges.</li>
